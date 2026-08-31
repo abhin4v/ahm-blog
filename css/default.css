@@ -95,6 +95,10 @@ body {
     background-color 0.2s;
 }
 
+body main {
+  min-block-size: 80svb;
+}
+
 /* Headings */
 h1,
 h2,
