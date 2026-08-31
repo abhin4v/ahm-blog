@@ -1,0 +1,14 @@
+<h1>{{title}}</h1>
+
+<div class="post-info">
+  <p>
+    Posted on <time datetime="{{date_time}}">{{date}}</time>
+    {{#author}} by {{author}} {{/author}}
+  </p>
+  <ul class="tags">
+    {{#tags}}
+    <li><a href="{{base_url}}/tags/{{.}}/">{{.}}</a></li>
+    {{/tags}}
+  </ul>
+</div>
+{{{content}}}
