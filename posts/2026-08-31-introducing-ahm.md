@@ -1,5 +1,5 @@
 ---
-title: What is Ahm?
+title: Introducing Ahm
 tags:
   - design
 ---
@@ -61,9 +61,10 @@ The programming languages that are the major influences on Ahm are:
 
 The books I'm using as references:
 
-- [Essentials of Compilation]
+- [Essentials of Compilation, An Incremental Approach in Racket]
 - [Engineering a Compiler, 3rd Edition]
 - [Crafting Interpreters]
+- [Lisp in Small Pieces]
 
 The name "Ahm" comes from [The Books of Earthsea] series by [Ursula K. Le Guin], where it means ["The beginning"]. In Sanskrit, Ahm sounds like [अहम्], which has same roots as English's "I am". This is a delightful coincidence, Lisp being popular for its [meta-circular evaluator].
 
@@ -76,9 +77,10 @@ This post is my declaration of bringing Ahm to this world. Now, onward!
 [Clojure]: https://clojure.org
 [Haskell]: https://www.haskell.org/
 [Carp]: https://github.com/carp-lang/Carp
-[Essentials of Compilation]: https://mitpress.mit.edu/9780262047760/essentials-of-compilation/
+[Essentials of Compilation, An Incremental Approach in Racket]: https://mitpress.mit.edu/9780262047760/essentials-of-compilation/
 [Engineering a Compiler, 3rd Edition]: https://shop.elsevier.com/books/engineering-a-compiler/cooper/978-0-12-815412-0
 [Crafting Interpreters]: https://craftinginterpreters.com/
+[Lisp in Small Pieces]: https://christian.queinnec.org/WWW/LiSP.html
 [The Books of Earthsea]: https://www.ursulakleguin.com/the-books-of-earthsea
 [Ursula K. Le Guin]: https://www.ursulakleguin.com
 ["The beginning"]: https://earthsea.fandom.com/wiki/Old_Speech#:~:text=ahm
