@@ -59,6 +59,12 @@ The programming languages that are the major influences on Ahm are:
 - [Haskell]
 - [Carp]
 
+The books I'm using as references:
+
+- [Essentials of Compilation]
+- [Engineering a Compiler, 3rd Edition]
+- [Crafting Interpreters]
+
 The name "Ahm" comes from [The Books of Earthsea] series by [Ursula K. Le Guin], where it means ["The beginning"]. In Sanskrit, Ahm sounds like [अहम्], which has same roots as English's "I am". This is a delightful coincidence, Lisp being popular for its [meta-circular evaluator].
 
 ---
@@ -70,8 +76,11 @@ This post is my declaration of bringing Ahm to this world. Now, onward!
 [Clojure]: https://clojure.org
 [Haskell]: https://www.haskell.org/
 [Carp]: https://github.com/carp-lang/Carp
-[meta-circular evaluator]: https://en.wikipedia.org/wiki/Meta-circular_evaluator
+[Essentials of Compilation]: https://mitpress.mit.edu/9780262047760/essentials-of-compilation/
+[Engineering a Compiler, 3rd Edition]: https://shop.elsevier.com/books/engineering-a-compiler/cooper/978-0-12-815412-0
+[Crafting Interpreters]: https://craftinginterpreters.com/
 [The Books of Earthsea]: https://www.ursulakleguin.com/the-books-of-earthsea
 [Ursula K. Le Guin]: https://www.ursulakleguin.com
 ["The beginning"]: https://earthsea.fandom.com/wiki/Old_Speech#:~:text=ahm
 [अहम्]: https://en.wiktionary.org/wiki/%E0%A4%85%E0%A4%B9%E0%A4%AE%E0%A5%8D
+[meta-circular evaluator]: https://en.wikipedia.org/wiki/Meta-circular_evaluator
