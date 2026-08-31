@@ -10,7 +10,7 @@ jobs:
     name: build
     runs-on: ubuntu-26.04
     env:
-      NIXPKGS_BRANCH: release-26.05
+      NIXPKGS_BRANCH: "26.05"
     steps:
       - name: checkout
         uses: actions/checkout@v6
@@ -21,7 +21,7 @@ jobs:
         id: nixpkgs
         run: |
           set -euo pipefail
-          SHA=$(git ls-remote https://github.com/NixOS/nixpkgs.git "refs/heads/$NIXPKGS_BRANCH" | cut -f1)
+          SHA=$(git ls-remote https://github.com/NixOS/nixpkgs.git "refs/tags/$NIXPKGS_BRANCH" | cut -f1)
           echo "sha=$SHA" >> "$GITHUB_OUTPUT"
 
       - name: cache blog bundle
