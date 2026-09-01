@@ -47,7 +47,7 @@ Here are the principles and guidelines I'll follow while writing Ahm:
 - No AI will be used for writing or testing Ahm.
 - The bootstrapping compiler will be written in Haskell. A compiler may be written later in Ahm to self-host it.
 - The Haskell compiler will try to be as simple as possible, while also trying to be performant. Tradeoffs between simplicity and performance will be made on case-by-case basis.
-- There will be regular blogposts on this blog updating about the development.
+- Ahm will be developed in public. The source code will be open. There will be regular blogposts on this blog updating about the development.
 - Ahm may never be useful for real-world programs, and that's okay.
 - I'm writing Ahm for teaching myself and for having fun. This may result in unusual designs and implementations, and that's okay.
 
@@ -58,6 +58,7 @@ The programming languages that are the major influences on Ahm are:
 - [Clojure]
 - [Haskell]
 - [Carp]
+- [Typed Racket]
 
 The books I'm using as references:
 
@@ -77,6 +78,7 @@ This post is my declaration of bringing Ahm to this world. Now, onward!
 [Clojure]: https://clojure.org
 [Haskell]: https://www.haskell.org/
 [Carp]: https://github.com/carp-lang/Carp
+[Typed Racket]: https://docs.racket-lang.org/ts-guide/
 [Essentials of Compilation, An Incremental Approach in Racket]: https://mitpress.mit.edu/9780262047760/essentials-of-compilation/
 [Engineering a Compiler, 3rd Edition]: https://shop.elsevier.com/books/engineering-a-compiler/cooper/978-0-12-815412-0
 [Crafting Interpreters]: https://craftinginterpreters.com/
