@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?><feed xmlns="http://www.w3.org/2005/Atom"><title type="text">Ahm Blog</title><id>https://projects.abhinavsarkar.net/ahm/feed.atom</id><updated>2026-08-31T00:00:00Z</updated><link href="https://projects.abhinavsarkar.net/ahm/feed.atom" rel="self"/><link href="https://projects.abhinavsarkar.net/ahm"/><author><name>Abhinav Sarkar</name><uri>https://abhinavsarkar.net/about/</uri><email>abhinav@abhinavsarkar.net</email></author><category label="design" term="design"/><rights type="text">© 2026, Abhinav Sarkar</rights><entry><id>https://projects.abhinavsarkar.net/ahm/posts/2026-08-31-introducing-ahm/</id><title type="text">Introducing Ahm</title><updated>2026-08-31T00:00:00Z</updated><author><name>Abhinav Sarkar</name><uri>https://abhinavsarkar.net/about/</uri><email>abhinav@abhinavsarkar.net</email></author><category label="design" term="design"/><content type="html">&lt;p&gt;Ahm is a new programming language that I’m going to create. Currently
+just an idea, but I want to note down my thoughts about it. As they say,
+&lt;em&gt;Writing is Thinking&lt;/em&gt;, and maybe this will help me flesh out my
+half-baked thoughts.&lt;/p&gt;
+&lt;h2 id="motivation-why"&gt;Motivation / Why&lt;/h2&gt;
+&lt;p&gt;Why am I creating another programming language when there are already
+so many? For one, I’ve not created most of them. I want to write one
+from scratch to learn more about Programming Language theory, design,
+and implementation. I also want Ahm to be my playground to try out new
+ideas, theoretical and practical.&lt;/p&gt;
+&lt;h2 id="design-what"&gt;Design / What&lt;/h2&gt;
+&lt;p&gt;Ahm will be a &lt;a
+href="https://en.wikipedia.org/wiki/statically-typed"&gt;statically
+typed&lt;/a&gt; &lt;a
+href="https://en.wikipedia.org/wiki/Lisp_(programming_language)"&gt;Lisp&lt;/a&gt;.
+It will have these features:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;S-expression based syntax.&lt;/li&gt;
+&lt;li&gt;Strong static typing.&lt;/li&gt;
+&lt;li&gt;Strict evaluation.&lt;/li&gt;
+&lt;li&gt;Immutable by default.&lt;/li&gt;
+&lt;li&gt;Expression-oriented.&lt;/li&gt;
+&lt;li&gt;Boolean, character, string, integer, long, float, and double
+literals, types, and values.&lt;/li&gt;
+&lt;li&gt;Usual arithmetic operations.&lt;/li&gt;
+&lt;li&gt;Usual bitwise and logical operations.&lt;/li&gt;
+&lt;li&gt;Usual comparison operations.&lt;/li&gt;
+&lt;li&gt;Variable bindings and assignments.&lt;/li&gt;
+&lt;li&gt;Conditional and looping expressions.&lt;/li&gt;
+&lt;li&gt;Function declarations and calls, with support for recursion.&lt;/li&gt;
+&lt;li&gt;First class functions and anonymous functions.&lt;/li&gt;
+&lt;li&gt;Multi arity functions.&lt;/li&gt;
+&lt;li&gt;Mutable closures.&lt;/li&gt;
+&lt;li&gt;Arrays, structs (product types) and variants (sum types).&lt;/li&gt;
+&lt;li&gt;Parametric polymorphism with Generics.&lt;/li&gt;
+&lt;li&gt;Protocol / interface based subtyping.&lt;/li&gt;
+&lt;li&gt;Generic arrays and data types.&lt;/li&gt;
+&lt;li&gt;Exhaustive pattern matching on variants, and destructuring on
+structs.&lt;/li&gt;
+&lt;li&gt;File based namespacing and imports.&lt;/li&gt;
+&lt;li&gt;Type checking and inferencing.&lt;/li&gt;
+&lt;li&gt;Garbage collection.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Ahm code will be compiled to native executables, and will support
+most popular architectures. It may have multiple codegen backends. It
+may also have an interpreter.&lt;/p&gt;
+&lt;h2 id="principles-how"&gt;Principles / How&lt;/h2&gt;
+&lt;p&gt;Here are the principles and guidelines I’ll follow while writing
+Ahm:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;No AI will be used for writing or testing Ahm.&lt;/li&gt;
+&lt;li&gt;The bootstrapping compiler will be written in Haskell. A compiler
+may be written later in Ahm to self-host it.&lt;/li&gt;
+&lt;li&gt;The Haskell compiler will try to be as simple as possible, while
+also trying to be performant. Tradeoffs between simplicity and
+performance will be made on case-by-case basis.&lt;/li&gt;
+&lt;li&gt;Ahm will be developed in public. The source code will be open. There
+will be regular blogposts on this blog updating about the
+development.&lt;/li&gt;
+&lt;li&gt;Ahm may never be useful for real-world programs, and that’s
+okay.&lt;/li&gt;
+&lt;li&gt;I’m writing Ahm for teaching myself and for having fun. This may
+result in unusual designs and implementations, and that’s okay.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="influences-where"&gt;Influences / Where&lt;/h2&gt;
+&lt;p&gt;The programming languages that are the major influences on Ahm
+are:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://clojure.org"&gt;Clojure&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.haskell.org/"&gt;Haskell&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/carp-lang/Carp"&gt;Carp&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://docs.racket-lang.org/ts-guide/"&gt;Typed
+Racket&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The books I’m using as references:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a
+href="https://mitpress.mit.edu/9780262047760/essentials-of-compilation/"&gt;Essentials
+of Compilation, An Incremental Approach in Racket&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a
+href="https://shop.elsevier.com/books/engineering-a-compiler/cooper/978-0-12-815412-0"&gt;Engineering
+a Compiler, 3rd Edition&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://craftinginterpreters.com/"&gt;Crafting
+Interpreters&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://christian.queinnec.org/WWW/LiSP.html"&gt;Lisp in Small
+Pieces&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The name “Ahm” comes from &lt;a
+href="https://www.ursulakleguin.com/the-books-of-earthsea"&gt;The Books of
+Earthsea&lt;/a&gt; series by &lt;a href="https://www.ursulakleguin.com"&gt;Ursula K.
+Le Guin&lt;/a&gt;, where it means &lt;a
+href="https://earthsea.fandom.com/wiki/Old_Speech#:~:text=ahm"&gt;“The
+beginning”&lt;/a&gt;. In Sanskrit, Ahm sounds like &lt;a
+href="https://en.wiktionary.org/wiki/%E0%A4%85%E0%A4%B9%E0%A4%AE%E0%A5%8D"&gt;अहम्&lt;/a&gt;,
+which has same roots as English’s “I am”. This is a delightful
+coincidence, Lisp being popular for its &lt;a
+href="https://en.wikipedia.org/wiki/Meta-circular_evaluator"&gt;meta-circular
+evaluator&lt;/a&gt;.&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;This post is my declaration of bringing Ahm to this world. Now,
+onward!&lt;/p&gt;</content><link href="https://projects.abhinavsarkar.net/ahm/posts/2026-08-31-introducing-ahm/" rel="alternate"/><published>2026-08-31T00:00:00Z</published><rights type="text">© 2026, Abhinav Sarkar</rights></entry></feed>

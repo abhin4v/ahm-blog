@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="language" content="EN" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Ahm Blog — Introducing Ahm</title>
+    <meta name="description" content="Ahm programming language blog" />
+    <meta name="author" content="Abhinav Sarkar" />
+    <meta name="copyright" content="Abhinav Sarkar 2026" />
+    <meta name="robots" content="index, follow" />
+
+    <meta property="og:url" content="https://projects.abhinavsarkar.net/ahm" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Ahm Blog — Introducing Ahm" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:site_name" content="Ahm Blog" />
+    <meta property="og:description" content="Ahm programming language blog" />
+    <script>
+    if (location.hostname === "abhin4v.github.io") {
+      location.replace("https://projects.abhinavsarkar.net/ahm/" + location.pathname.replace(/\/ahm-blog\//, ""));
+    }
+    </script>
+    <script async src="https://stati.stic.earth/js/pa-8-mq6r2tdy2IOi5SPnzu3.js"></script>
+    <script>
+      window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
+      plausible.init()
+    </script>
+
+    <link rel="stylesheet" type="text/css" href="https://projects.abhinavsarkar.net/ahm/css/default.css" />
+    <link rel="me" href="https://abhinavsarkar.net/about/" type="text/html" />
+    <link rel="author" href="https://abhinavsarkar.net/about/" type="text/html" />
+    <link rel="alternate" type="application/atom+xml" title="Feed" href="https://projects.abhinavsarkar.net/ahm/feed.atom" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="https://projects.abhinavsarkar.net/ahm/" style="font-weight: bold">Ahm Blog</a>
+        <a href="https://projects.abhinavsarkar.net/ahm/archive/">Archive</a>
+        <a href="https://projects.abhinavsarkar.net/ahm/contact/">Contact</a>
+      </nav>
+    </header>
+    <main class="post">
+      <h1>Introducing Ahm</h1>
+
+<div class="post-info">
+  <p>
+    Posted on <time datetime="2026-08-31T00:00:00Z">August 31, 2026</time>
+    
+  </p>
+  <ul class="tags">
+    <li><a href="https://projects.abhinavsarkar.net/ahm/tags/design/">design</a></li>
+  </ul>
+</div>
+<p>Ahm is a new programming language that I’m going to create. Currently
+just an idea, but I want to note down my thoughts about it. As they say,
+<em>Writing is Thinking</em>, and maybe this will help me flesh out my
+half-baked thoughts.</p>
+<h2 id="motivation-why">Motivation / Why</h2>
+<p>Why am I creating another programming language when there are already
+so many? For one, I’ve not created most of them. I want to write one
+from scratch to learn more about Programming Language theory, design,
+and implementation. I also want Ahm to be my playground to try out new
+ideas, theoretical and practical.</p>
+<h2 id="design-what">Design / What</h2>
+<p>Ahm will be a <a
+href="https://en.wikipedia.org/wiki/statically-typed">statically
+typed</a> <a
+href="https://en.wikipedia.org/wiki/Lisp_(programming_language)">Lisp</a>.
+It will have these features:</p>
+<ul>
+<li>S-expression based syntax.</li>
+<li>Strong static typing.</li>
+<li>Strict evaluation.</li>
+<li>Immutable by default.</li>
+<li>Expression-oriented.</li>
+<li>Boolean, character, string, integer, long, float, and double
+literals, types, and values.</li>
+<li>Usual arithmetic operations.</li>
+<li>Usual bitwise and logical operations.</li>
+<li>Usual comparison operations.</li>
+<li>Variable bindings and assignments.</li>
+<li>Conditional and looping expressions.</li>
+<li>Function declarations and calls, with support for recursion.</li>
+<li>First class functions and anonymous functions.</li>
+<li>Multi arity functions.</li>
+<li>Mutable closures.</li>
+<li>Arrays, structs (product types) and variants (sum types).</li>
+<li>Parametric polymorphism with Generics.</li>
+<li>Protocol / interface based subtyping.</li>
+<li>Generic arrays and data types.</li>
+<li>Exhaustive pattern matching on variants, and destructuring on
+structs.</li>
+<li>File based namespacing and imports.</li>
+<li>Type checking and inferencing.</li>
+<li>Garbage collection.</li>
+</ul>
+<p>Ahm code will be compiled to native executables, and will support
+most popular architectures. It may have multiple codegen backends. It
+may also have an interpreter.</p>
+<h2 id="principles-how">Principles / How</h2>
+<p>Here are the principles and guidelines I’ll follow while writing
+Ahm:</p>
+<ul>
+<li>No AI will be used for writing or testing Ahm.</li>
+<li>The bootstrapping compiler will be written in Haskell. A compiler
+may be written later in Ahm to self-host it.</li>
+<li>The Haskell compiler will try to be as simple as possible, while
+also trying to be performant. Tradeoffs between simplicity and
+performance will be made on case-by-case basis.</li>
+<li>Ahm will be developed in public. The source code will be open. There
+will be regular blogposts on this blog updating about the
+development.</li>
+<li>Ahm may never be useful for real-world programs, and that’s
+okay.</li>
+<li>I’m writing Ahm for teaching myself and for having fun. This may
+result in unusual designs and implementations, and that’s okay.</li>
+</ul>
+<h2 id="influences-where">Influences / Where</h2>
+<p>The programming languages that are the major influences on Ahm
+are:</p>
+<ul>
+<li><a href="https://clojure.org">Clojure</a></li>
+<li><a href="https://www.haskell.org/">Haskell</a></li>
+<li><a href="https://github.com/carp-lang/Carp">Carp</a></li>
+<li><a href="https://docs.racket-lang.org/ts-guide/">Typed
+Racket</a></li>
+</ul>
+<p>The books I’m using as references:</p>
+<ul>
+<li><a
+href="https://mitpress.mit.edu/9780262047760/essentials-of-compilation/">Essentials
+of Compilation, An Incremental Approach in Racket</a></li>
+<li><a
+href="https://shop.elsevier.com/books/engineering-a-compiler/cooper/978-0-12-815412-0">Engineering
+a Compiler, 3rd Edition</a></li>
+<li><a href="https://craftinginterpreters.com/">Crafting
+Interpreters</a></li>
+<li><a href="https://christian.queinnec.org/WWW/LiSP.html">Lisp in Small
+Pieces</a></li>
+</ul>
+<p>The name “Ahm” comes from <a
+href="https://www.ursulakleguin.com/the-books-of-earthsea">The Books of
+Earthsea</a> series by <a href="https://www.ursulakleguin.com">Ursula K.
+Le Guin</a>, where it means <a
+href="https://earthsea.fandom.com/wiki/Old_Speech#:~:text=ahm">“The
+beginning”</a>. In Sanskrit, Ahm sounds like <a
+href="https://en.wiktionary.org/wiki/%E0%A4%85%E0%A4%B9%E0%A4%AE%E0%A5%8D">अहम्</a>,
+which has same roots as English’s “I am”. This is a delightful
+coincidence, Lisp being popular for its <a
+href="https://en.wikipedia.org/wiki/Meta-circular_evaluator">meta-circular
+evaluator</a>.</p>
+<hr />
+<p>This post is my declaration of bringing Ahm to this world. Now,
+onward!</p>
+
+    </main>
+    <footer>
+      Built with <a href="https://abhin4v.github.io/shake-blog/">BlogShake</a>
+    </footer>
+  </body>
+</html>
